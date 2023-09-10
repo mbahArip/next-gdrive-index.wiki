@@ -19,3 +19,7 @@ Simply create a `.readme.md` inside the folder
 ## Is it possible to allow another person to download protected files?
 By default you can share download link with temporary download token to allow other person to download it, but if you want to disable the protection you can set `allowDownloadProtectedFile` inside apiConfig to true  
 > This config will removing temporary download token and make the file available to download by anyone whenever they want, as long as the file isn't deleted.
+
+## I don't like the blue color, can i change it?
+Yes you can change the defaultAccentColor under siteConfig to any other color.  
+It should have a list of tailwindcss color that you can choose.
