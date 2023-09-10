@@ -55,11 +55,13 @@ There are only 4 keys inside of .env file:
 - **NEXT_PUBLIC_VERCEL_URL**: WILL BE USED FOR DEV PURPOSE ONLY. Vercel will set this to the project url automatically, so there no need to add this to vercel deployment.
 
 ## Deploying
+### Vercel
 - Open your vercel dashboard
 - Click add new > project button
 - Select the repository you fork
 - On the Environment Variables section, insert all .env content there (you can copy the content and then paste it to automatically populate the .env)
 - Deploy and enjoy.
 
+### Another service
 For another service, you can check their own documentation for how to deploy a project.
 And also, make sure to match fileSizeLimit to your the service limit in gIndex.config.ts
