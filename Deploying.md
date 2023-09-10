@@ -2,17 +2,13 @@
 
 This documentation will walk you through the steps to deploy this project on vercel.
 
-## Prerequisites
-- Google Cloud account
-- Vercel account
-
 ## Steps
 1. Create Google Cloud project and enable the Google Drive API
 2. Create service account
 3. Create shared folder for service account
 4. Configuring the project
 5. Configuring .env
-6. Deploy to vercel
+6. Deploying
 
 ## Create a Google Cloud project and enable the Google Drive API
 To create a Google Cloud project, follow these steps:
@@ -58,9 +54,12 @@ There are only 4 keys inside of .env file:
 - **NEXT_PUBLIC_SITE_PASSWORD**: The password that will be used if you set private index to true in config files.
 - **NEXT_PUBLIC_VERCEL_URL**: WILL BE USED FOR DEV PURPOSE ONLY. Vercel will set this to the project url automatically, so there no need to add this to vercel deployment.
 
-## Deploying to vercel
+## Deploying
 - Open your vercel dashboard
 - Click add new > project button
 - Select the repository you fork
 - On the Environment Variables section, insert all .env content there (you can copy the content and then paste it to automatically populate the .env)
 - Deploy and enjoy.
+
+For another service, you can check their own documentation for how to deploy a project.
+And also, make sure to match fileSizeLimit to your the service limit in gIndex.config.ts
