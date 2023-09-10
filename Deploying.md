@@ -1,5 +1,4 @@
-# Deploying to Vercel
-
+# Deploying Guide
 This documentation will walk you through the steps to deploy this project on vercel.
 
 ## Steps
